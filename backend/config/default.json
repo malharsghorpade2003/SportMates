@@ -1,0 +1,9 @@
+{
+  "mongoURI": "mongodb://127.0.0.1:27017/sportbuddy",
+  "session_secret": "mysupersecret",
+
+  "jwt_secret": "myjwtsecret",
+
+  "googleClientId": "ADD_IN_ENV",
+  "googleClientSecret": "ADD_IN_ENV"
+}
